@@ -168,7 +168,7 @@
     fd
     ripgrep
     htop
-    nvtopPackages.nvidia
+    nvtop
 
     # General Development Tools
     vim
