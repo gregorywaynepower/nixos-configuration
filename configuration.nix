@@ -125,6 +125,9 @@
   # Add SMS functionality for KDE Kontact
   programs.kdeconnect.enable = true;
 
+  # Add localsend for open source AirDrop alternative.
+  programs.localsend.enable = true;
+
   # Enables KDE PIM base packages
   programs.kde-pim = {
     enable = true;
