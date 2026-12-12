@@ -241,6 +241,7 @@
     libreoffice
     obsidian
     font-awesome # Font Awesome OTF Fonts
+    localsend
 
     # Hardware/System Utilities (Optional)
     kdePackages.isoimagewriter # Write hybrid ISOs to USB
